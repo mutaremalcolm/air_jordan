@@ -15,7 +15,7 @@
     "@fortawesome/free-solid-svg-icons": "^6.4.0",
     "@fortawesome/react-fontawesome": "^0.2.0",
     "@mapbox/search-js-react": "^1.0.0-beta.17",
-    "@netlify/plugin-nextjs": "^4.40.0",
+    "@netlify/plugin-nextjs": "^5.16.10",
     "@types/leaflet": "^1.9.3",
     "@types/mapbox-gl": "^2.7.13",
     "@types/react-tooltip": "^4.2.4",
@@ -24,7 +24,7 @@
     "chart.js": "^4.4.0",
     "eslint": "8.43.0",
     "eslint-config-next": "13.4.7",
-    "glob": "^13.0.0",
+    "glob": "^15.0.0",
     "leaflet": "^1.9.4",
     "lodash": "^4.17.21",
     "mapbox-gl": "^2.15.0",
@@ -54,6 +54,6 @@
     "@types/react-autosuggest": "^10.1.6",
     "jsdom": "^26.0.0",
     "typescript": "^5.1.6",
-    "vitest": "^3.0.7"
+    "vitest": "^5.1.2"
   }
 }
